@@ -1,0 +1,66 @@
+.bar {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: var(--lithographic-border);
+  font: var(--font-label-caps);
+  font-size: 10px;
+}
+
+.item[data-stat='R'] {
+  border-color: var(--m3-primary);
+  color: var(--m3-primary);
+}
+
+.item[data-stat='O'] {
+  border-color: var(--m3-outline-variant);
+  color: var(--m3-on-surface-variant);
+}
+
+.item[data-stat='K'] {
+  border-color: var(--m3-outline-variant);
+  color: var(--m3-on-secondary-container);
+}
+
+.item[data-stat='W'] {
+  border-color: var(--m3-outline-variant);
+  color: var(--m3-on-surface-variant);
+}
+
+.boxLabel {
+  line-height: 1;
+  font-weight: 700;
+}
+
+.value {
+  display: none;
+}
+
+/* Compact mobile: show value under letter on slightly wider screens */
+@media (min-width: 380px) {
+  .item {
+    width: auto;
+    min-width: 36px;
+    height: auto;
+    padding: 4px 6px;
+    flex-direction: row;
+    gap: 4px;
+  }
+
+  .value {
+    display: inline;
+    font-variant-numeric: tabular-nums;
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--m3-on-surface);
+  }
+}

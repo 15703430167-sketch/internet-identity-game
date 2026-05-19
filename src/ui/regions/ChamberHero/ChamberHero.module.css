@@ -1,0 +1,82 @@
+.frame {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  border: var(--lithographic-border);
+  background: var(--m3-surface-container-low);
+  transition: opacity var(--transition-crossfade);
+}
+
+.image,
+.placeholder {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image {
+  opacity: 0.4;
+  filter: grayscale(1);
+  mix-blend-mode: luminosity;
+}
+
+.placeholder {
+  background: radial-gradient(ellipse at 50% 30%, var(--m3-surface-bright) 0%, transparent 70%);
+}
+
+.gradientTop {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--m3-background), transparent 55%, transparent);
+  pointer-events: none;
+}
+
+.silhouette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% 80%, rgba(0, 0, 0, 0.45), transparent);
+  pointer-events: none;
+}
+
+.badge {
+  position: absolute;
+  bottom: var(--space-sm);
+  left: var(--space-sm);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.badgeDot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--m3-secondary);
+  box-shadow: 0 0 8px rgba(255, 180, 168, 0.6);
+}
+
+.badgeText {
+  font: var(--font-label-caps);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--m3-on-surface-variant);
+  font-size: 10px;
+}
+
+.vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 25%, var(--overlay-vignette) 100%);
+  pointer-events: none;
+}
+
+.grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.08;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  pointer-events: none;
+}

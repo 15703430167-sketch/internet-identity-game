@@ -1,0 +1,44 @@
+.shell {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background: var(--m3-surface);
+}
+
+.scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: var(--space-sm);
+}
+
+.hero {
+  margin: var(--space-sm) var(--margin-mobile) 0;
+  aspect-ratio: 21 / 9;
+  min-height: 120px;
+  max-height: 180px;
+  overflow: hidden;
+}
+
+.shell[data-variant='finale'] .hero {
+  max-height: 200px;
+}
+
+.body {
+  padding: 0 var(--margin-mobile);
+}
+
+.vote {
+  flex: 0 0 auto;
+  padding: var(--space-md) var(--margin-mobile);
+  padding-top: var(--space-lg);
+  background: var(--m3-surface-container-highest);
+  border-top: 1px solid var(--m3-outline-variant);
+  max-height: var(--vote-area-max-h);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}

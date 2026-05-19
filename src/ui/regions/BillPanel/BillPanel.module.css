@@ -1,0 +1,106 @@
+.article {
+  position: relative;
+  margin: var(--space-md) 0 var(--space-lg);
+  padding: var(--space-lg) var(--space-md);
+  background: var(--m3-surface-container);
+  border: var(--lithographic-border);
+}
+
+.corner {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 64px;
+  height: 64px;
+  border-top: 2px solid var(--m3-outline-variant);
+  border-right: 2px solid var(--m3-outline-variant);
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+.header {
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--m3-outline-variant);
+}
+
+.decretMeta {
+  display: block;
+  font: var(--font-label-caps);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--m3-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-display);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--m3-on-surface);
+  margin: 0 0 var(--space-md);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.tag {
+  padding: 4px 8px;
+  font: var(--font-label-caps);
+  font-size: 10px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.tag_emergency {
+  background: var(--m3-secondary-container);
+  color: var(--m3-on-secondary-container);
+}
+
+.tag_judiciary {
+  background: var(--m3-surface-variant);
+  color: var(--m3-on-surface-variant);
+}
+
+.tag_neutral {
+  background: var(--m3-surface-variant);
+  color: var(--m3-on-surface-variant);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.lead {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body-lg);
+  line-height: 1.6;
+  color: var(--m3-on-surface);
+  margin: 0;
+}
+
+.lead::first-letter {
+  float: left;
+  font-family: var(--font-serif);
+  font-size: 3rem;
+  font-weight: 600;
+  line-height: 1;
+  margin: 0.08em 0.14em 0 0;
+}
+
+.quote {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body-md);
+  line-height: 1.6;
+  color: var(--m3-on-surface-variant);
+  font-style: italic;
+  margin: 0;
+}

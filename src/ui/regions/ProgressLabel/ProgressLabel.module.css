@@ -1,0 +1,7 @@
+.label {
+  font: var(--font-label-caps);
+  letter-spacing: 0.06em;
+  font-size: 11px;
+  color: var(--m3-on-surface-variant);
+  text-transform: none;
+}
